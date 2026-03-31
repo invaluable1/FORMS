@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .login-form {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        form{
+            width: 350px;
+            background-color: burlywood;
+            padding: 20px 30px;
+            display: flex;
+            flex-direction: column;
+        }
+form h2{
+    text-align: center;
+    color: white;
+}
+form input{
+    padding: 10px 5px;
+    border-radius: 8px;
+    border: none;
+}
+.submit-button{
+    background-color: burlywood;
+    color: white;
+}
+    </style>
+
+</head>
+<body>
+    <div class="login-form">
+        <form>
+            <h2>Login</h2>
+            <label for="email">Email: </label>
+            <input type="email" name="email" required placeholder="Enter a valid email">
+            <br>
+            <label for="password">Password</label>
+            <input type="password" name="password" placeholder="***********" required>
+            <br>
+            <input type="submit" value="Login" class="submit-button">
+
+        </form>
+    </div>
+</body>
+</html>
